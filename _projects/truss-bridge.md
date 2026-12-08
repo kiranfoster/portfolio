@@ -6,7 +6,7 @@ technologies:
 - Statics & Structural Analysis
 - Unit-Load Deflection Method
 featured: true
-image: /assets/images/truss-bridge.png
+image: /assets/images/new-pic.png
 imagealt: 4-bay aluminum Pratt truss pedestrian bridge design
 ---
 
